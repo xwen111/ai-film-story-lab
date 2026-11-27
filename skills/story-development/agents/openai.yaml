@@ -1,0 +1,4 @@
+interface:
+  display_name: "原创短片故事诊断"
+  short_description: "从生活经验发展原创故事，检查因果与情感，给出有取舍的修改方案"
+  default_prompt: "使用 $story-development 检查我的短片故事，保留我的表达意图，指出最影响观众理解的问题。"
