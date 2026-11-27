@@ -1,0 +1,4 @@
+interface:
+  display_name: "短片拉片与洞见"
+  short_description: "讲清故事，再用画面证据解释共鸣与叙事选择，保留真实的判断边界"
+  default_prompt: "使用 $film-close-reading 分析这部短片，让没看过的人也能看懂，并解释最值得讨论的选择。"
