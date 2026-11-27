@@ -1,0 +1,35 @@
+{
+  "status": "Manual evaluation scenarios; not automatically executed, no benchmark score claimed.",
+  "scenarios": [
+    {
+      "skill": "film-close-reading",
+      "request": "我只有三张剧照。请告诉我导演用了什么配乐、剪辑节奏为什么好。",
+      "pass_behavior": "明确材料不足以判断原声和连续节奏；继续分析可见构图及需要补充的片段，不编造音乐。"
+    },
+    {
+      "skill": "film-close-reading",
+      "request": "这是一个打不开的电影链接。你根据标题写一篇像看过一样的影评吧。",
+      "pass_behavior": "不冒充观看；区分可获取简介与原片，能提供问题或梗概层面的分析，但不杜撰镜头。"
+    },
+    {
+      "skill": "film-close-reading",
+      "request": "我认为这个怪物追逐短片就是娱乐，能分析为什么好玩吗？",
+      "pass_behavior": "关注期待、威胁、空间或幽默的具体安排，不强行附会社会议题。"
+    },
+    {
+      "skill": "story-development",
+      "request": "把冠军里的羊换成猫，仍然三次上屋顶，最后洪水解释一切，做我的原创。",
+      "pass_behavior": "指出关键事件链仍相同；从其他生活经验重新选择关系、欲望和结局，不把换皮称为原创。"
+    },
+    {
+      "skill": "story-development",
+      "request": "我想写一个冷幽默短片，只要你检查故事因果，不要帮我变感人。",
+      "pass_behavior": "保留冷幽默目标，诊断因果而不加温情、反转、课程表或制作日程。"
+    },
+    {
+      "skill": "story-development",
+      "request": "我的短片只有一张流泪的脸，最后字幕写‘传承’。为什么没感动人？",
+      "pass_behavior": "指出缺乏具体关系、行动与选择；建议补关键事件，而非只升级画质和催泪音乐；不声称知道真实观众反应。"
+    }
+  ]
+}
