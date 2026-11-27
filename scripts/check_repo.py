@@ -61,7 +61,8 @@ def main():
             require(bool(obs.get("visible")), f"Missing visible observation: {film.get('id')}")
     credits = load_json("assets/credits.json").get("assets", [])
     registered = [asset.get("file") for asset in credits]
-    actual = {str(p.relative_to(ROOT)) for p in (ROOT / "assets/films").iterdir() if p.is_file()}
+    actual = {str(p.relative_to(ROOT)) for p in (ROOT / "assets/films").iterdir()
+              if p.is_file() and p.name != "README.md"}
     require(len(registered) == len(set(registered)), "Duplicate asset entries")
     require(set(registered) == actual, "Media files and attribution registry differ")
     for asset in credits:
