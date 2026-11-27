@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "notice": "Original films remain the property of their respective rights holders. These limited excerpts are included for the specific criticism and analysis in this project; this notice is not an authorization from those rights holders.",
+  "assets": [
+    {
+      "file": "assets/films/agent-ending.jpg",
+      "film_id": "the-field-agent",
+      "creator": "zackmmurray",
+      "source_url": "https://higgsfield.ai/@zackmmurray/projects/@id__ccd279bf-4e96-47a5-b127-d366babaaceb",
+      "kind": "still",
+      "timestamps_seconds": [
+        342
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 47203
+    },
+    {
+      "file": "assets/films/agent-fallen.jpg",
+      "film_id": "the-field-agent",
+      "creator": "zackmmurray",
+      "source_url": "https://higgsfield.ai/@zackmmurray/projects/@id__ccd279bf-4e96-47a5-b127-d366babaaceb",
+      "kind": "still",
+      "timestamps_seconds": [
+        144
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 42263
+    },
+    {
+      "file": "assets/films/agent-light.gif",
+      "film_id": "the-field-agent",
+      "creator": "zackmmurray",
+      "source_url": "https://higgsfield.ai/@zackmmurray/projects/@id__ccd279bf-4e96-47a5-b127-d366babaaceb",
+      "kind": "gif",
+      "timestamps_seconds": [
+        310
+      ],
+      "processing": "Silent excerpt, 6 fps, width 384 px, 48-color palette, looping; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 475539,
+      "duration_seconds": 5
+    },
+    {
+      "file": "assets/films/agent-viewer.jpg",
+      "film_id": "the-field-agent",
+      "creator": "zackmmurray",
+      "source_url": "https://higgsfield.ai/@zackmmurray/projects/@id__ccd279bf-4e96-47a5-b127-d366babaaceb",
+      "kind": "still",
+      "timestamps_seconds": [
+        18
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 50301
+    },
+    {
+      "file": "assets/films/ballast-rescue.gif",
+      "film_id": "ballast",
+      "creator": "studio141",
+      "source_url": "https://higgsfield.ai/@studio141/projects/ballast",
+      "kind": "gif",
+      "timestamps_seconds": [
+        220
+      ],
+      "processing": "Silent excerpt, 6 fps, width 384 px, 48-color palette, looping; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 437744,
+      "duration_seconds": 4
+    },
+    {
+      "file": "assets/films/ballast-shell.jpg",
+      "film_id": "ballast",
+      "creator": "studio141",
+      "source_url": "https://higgsfield.ai/@studio141/projects/ballast",
+      "kind": "still",
+      "timestamps_seconds": [
+        366
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 52109
+    },
+    {
+      "file": "assets/films/ballast.jpg",
+      "film_id": "ballast",
+      "creator": "studio141",
+      "source_url": "https://higgsfield.ai/@studio141/projects/ballast",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        120,
+        222,
+        306
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 77124
+    },
+    {
+      "file": "assets/films/elevator-void.gif",
+      "film_id": "the-elevator",
+      "creator": "curious_media",
+      "source_url": "https://higgsfield.ai/@curious_media/projects/the-elevator",
+      "kind": "gif",
+      "timestamps_seconds": [
+        316
+      ],
+      "processing": "Silent excerpt, 6 fps, width 384 px, 48-color palette, looping; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 158107,
+      "duration_seconds": 4
+    },
+    {
+      "file": "assets/films/fix.jpg",
+      "film_id": "fix",
+      "creator": "production_pi",
+      "source_url": "https://higgsfield.ai/@production_pi/projects/fix",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        180,
+        312,
+        390
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 90857
+    },
+    {
+      "file": "assets/films/fukushima-cup.jpg",
+      "film_id": "fukushima",
+      "creator": "aist",
+      "source_url": "https://higgsfield.ai/@aist/projects/fukushima",
+      "kind": "still",
+      "timestamps_seconds": [
+        18
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 36396
+    },
+    {
+      "file": "assets/films/fukushima-dark.jpg",
+      "film_id": "fukushima",
+      "creator": "aist",
+      "source_url": "https://higgsfield.ai/@aist/projects/fukushima",
+      "kind": "still",
+      "timestamps_seconds": [
+        180
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 26332
+    },
+    {
+      "file": "assets/films/fukushima-water.gif",
+      "film_id": "fukushima",
+      "creator": "aist",
+      "source_url": "https://higgsfield.ai/@aist/projects/fukushima",
+      "kind": "gif",
+      "timestamps_seconds": [
+        94
+      ],
+      "processing": "Silent excerpt, 6 fps, width 384 px, 48-color palette, looping; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 523171,
+      "duration_seconds": 4
+    },
+    {
+      "file": "assets/films/girls-demons.jpg",
+      "film_id": "girls-demons",
+      "creator": "tambv",
+      "source_url": "https://higgsfield.ai/@tambv/projects/girls-demons",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        84,
+        342,
+        426
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 114222
+    },
+    {
+      "file": "assets/films/hunger-split.jpg",
+      "film_id": "hunger",
+      "creator": "sssacccade",
+      "source_url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film",
+      "kind": "still",
+      "timestamps_seconds": [
+        150
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 82978
+    },
+    {
+      "file": "assets/films/hunger.jpg",
+      "film_id": "hunger",
+      "creator": "sssacccade",
+      "source_url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        30,
+        114,
+        198
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 97520
+    },
+    {
+      "file": "assets/films/lullaby.jpg",
+      "film_id": "lullaby",
+      "creator": "keigo_matsumaru",
+      "source_url": "https://higgsfield.ai/@keigo_matsumaru/projects/lullaby",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        264,
+        924,
+        1092
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 110573
+    },
+    {
+      "file": "assets/films/meh-ending.jpg",
+      "film_id": "listen-to-meh",
+      "creator": "nue_nue",
+      "source_url": "https://higgsfield.ai/@nue_nue/projects/listen-to-meh",
+      "kind": "still",
+      "timestamps_seconds": [
+        312
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 35095
+    },
+    {
+      "file": "assets/films/meh-reaction.gif",
+      "film_id": "listen-to-meh",
+      "creator": "nue_nue",
+      "source_url": "https://higgsfield.ai/@nue_nue/projects/listen-to-meh",
+      "kind": "gif",
+      "timestamps_seconds": [
+        255
+      ],
+      "processing": "Silent excerpt, 6 fps, width 384 px, 48-color palette, looping; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 610839,
+      "duration_seconds": 4
+    },
+    {
+      "file": "assets/films/meh-roof.jpg",
+      "film_id": "listen-to-meh",
+      "creator": "nue_nue",
+      "source_url": "https://higgsfield.ai/@nue_nue/projects/listen-to-meh",
+      "kind": "still",
+      "timestamps_seconds": [
+        42
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 50013
+    },
+    {
+      "file": "assets/films/meh-storm.jpg",
+      "film_id": "listen-to-meh",
+      "creator": "nue_nue",
+      "source_url": "https://higgsfield.ai/@nue_nue/projects/listen-to-meh",
+      "kind": "still",
+      "timestamps_seconds": [
+        156
+      ],
+      "processing": "Resized frame; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 33745
+    },
+    {
+      "file": "assets/films/morek.jpg",
+      "film_id": "morek",
+      "creator": "lovii",
+      "source_url": "https://higgsfield.ai/@lovii/projects/morek",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        60,
+        294,
+        474
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 94930
+    },
+    {
+      "file": "assets/films/roar.jpg",
+      "film_id": "roar",
+      "creator": "vermeer_ice_9000",
+      "source_url": "https://higgsfield.ai/@vermeer_ice_9000/projects/roar",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        60,
+        150,
+        174
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 131131
+    },
+    {
+      "file": "assets/films/soulless.jpg",
+      "film_id": "soulless",
+      "creator": "yoav_yariv",
+      "source_url": "https://higgsfield.ai/@yoav_yariv/projects/soulless",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        72,
+        330,
+        990
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 103662
+    },
+    {
+      "file": "assets/films/the-coat.jpg",
+      "film_id": "the-coat",
+      "creator": "davidacfilm",
+      "source_url": "https://higgsfield.ai/@davidacfilm/projects/the-coat",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        54,
+        300,
+        540
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 85658
+    },
+    {
+      "file": "assets/films/the-elevator.jpg",
+      "film_id": "the-elevator",
+      "creator": "curious_media",
+      "source_url": "https://higgsfield.ai/@curious_media/projects/the-elevator",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        114,
+        318,
+        486
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 56636
+    },
+    {
+      "file": "assets/films/the-tortoise-and-the-hare.jpg",
+      "film_id": "the-tortoise-and-the-hare",
+      "creator": "benhamin",
+      "source_url": "https://higgsfield.ai/@benhamin/projects/the-tortoise-and-the-hare",
+      "kind": "three-frame-strip",
+      "timestamps_seconds": [
+        6,
+        144,
+        222
+      ],
+      "processing": "Resized, arranged in three panels with timestamp captions; existing marks retained.",
+      "license": "Third-party film excerpt; excluded from MIT. No redistribution or derivative-work permission granted by this project.",
+      "bytes": 90287
+    }
+  ]
+}
