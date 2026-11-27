@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "research_date": "2026-11-27",
+  "scope": "14 award winners, not all submissions",
+  "method": "Full-timeline visual sampling at approximately 6-second intervals with selected denser sections, readable subtitles and project pages; no complete original-audio review.",
+  "films": [
+    {
+      "id": "listen-to-meh",
+      "title": "Listen to Meh",
+      "creator": "nue_nue",
+      "source_url": "https://higgsfield.ai/@nue_nue/projects/listen-to-meh",
+      "award": "1st place",
+      "prize_usd": 500000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 42,
+          "visible": "黑羊在屋顶"
+        },
+        {
+          "time_seconds": 312,
+          "visible": "洪水包围屋舍，人和动物在屋顶"
+        }
+      ],
+      "interpretation": "结尾改变了观众对前面重复行为的判断。",
+      "limits": "不能证明羊有预知能力；挖坑与持枪使影片不只是温暖小品。",
+      "transfer_question": "这个动作第一次出现时有什么用途，结尾改变了哪项理解？"
+    },
+    {
+      "id": "fukushima",
+      "title": "Fukushima",
+      "creator": "aist",
+      "source_url": "https://higgsfield.ai/@aist/projects/fukushima",
+      "award": "2nd place",
+      "prize_usd": 200000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 18,
+          "visible": "工程师在控制室端杯子"
+        },
+        {
+          "time_seconds": 180,
+          "visible": "黑暗中手电照亮工程师的脸"
+        }
+      ],
+      "interpretation": "从日常与仪表到黑暗中的脸，控制能力的丧失变得具体。",
+      "limits": "戏剧人物和行动未作史料核验；音轨未听审。",
+      "transfer_question": "人物依赖的哪项条件失效，观众能看见它怎样改变处境吗？"
+    },
+    {
+      "id": "the-field-agent",
+      "title": "The Field Agent",
+      "creator": "zackmmurray",
+      "source_url": "https://higgsfield.ai/@zackmmurray/projects/@id__ccd279bf-4e96-47a5-b127-d366babaaceb",
+      "award": "3rd place",
+      "prize_usd": 100000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 144,
+          "visible": "稻草人摔在地上"
+        },
+        {
+          "time_seconds": 312,
+          "visible": "放映现场的背光与稻草人轮廓"
+        }
+      ],
+      "interpretation": "同一身体在不同视角下产生不同作用，成长不必靠获得新能力。",
+      "limits": "抽样不能证明所有动作连续性；不把推测的拍摄方式当制作记录。",
+      "transfer_question": "原先的限制能否在另一项任务或关系中被重新使用？"
+    },
+    {
+      "id": "the-tortoise-and-the-hare",
+      "title": "The Tortoise and the Hare",
+      "creator": "benhamin",
+      "source_url": "https://higgsfield.ai/@benhamin/projects/the-tortoise-and-the-hare",
+      "award": "Audience Choice",
+      "prize_usd": 100000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 6,
+          "visible": "兔子探险者"
+        },
+        {
+          "time_seconds": 144,
+          "visible": "异常长腿的龟壳怪物"
+        }
+      ],
+      "interpretation": "熟悉寓言里的物种常识为类型片的惊奇提供起点。",
+      "limits": "不为每个金色对象强配社会寓意。",
+      "transfer_question": "作品借用了观众哪项常识，又怎样改变它？"
+    },
+    {
+      "id": "ballast",
+      "title": "BALLAST",
+      "creator": "studio141",
+      "source_url": "https://higgsfield.ai/@studio141/projects/ballast",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 120,
+          "visible": "寄居蟹背着自制翅膀"
+        },
+        {
+          "time_seconds": 222,
+          "visible": "水下救援"
+        },
+        {
+          "time_seconds": 306,
+          "visible": "搭乘海鸟飞行"
+        }
+      ],
+      "interpretation": "关系改变了实现梦想的方式，身体限制没有被直接消除。",
+      "limits": "温暖的互助结局不代表环保问题已经解决。",
+      "transfer_question": "如果不用能力升级，人物还能怎样接近愿望？"
+    },
+    {
+      "id": "fix",
+      "title": "FIX",
+      "creator": "production_pi",
+      "source_url": "https://higgsfield.ai/@production_pi/projects/fix",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 180,
+          "visible": "纸云与图钉"
+        },
+        {
+          "time_seconds": 390,
+          "visible": "雨中的彩色雨伞"
+        }
+      ],
+      "interpretation": "纸和图钉将固定的能力与控制的愿望联系起来。",
+      "limits": "需要连续观看确认每一枚图钉的精确因果。",
+      "transfer_question": "美术材料是否真的决定了动作与代价？"
+    },
+    {
+      "id": "roar",
+      "title": "ROAR",
+      "creator": "vermeer_ice_9000",
+      "source_url": "https://higgsfield.ai/@vermeer_ice_9000/projects/roar",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 150,
+          "visible": "柜门内的成长照片"
+        },
+        {
+          "time_seconds": 174,
+          "visible": "清洁中的恐龙展牌"
+        }
+      ],
+      "interpretation": "后交代父亲的劳动，使游园奇观获得另一层情感。",
+      "limits": "不能推断一次游园决定职业，时间跨度是照片的叙事暗示。",
+      "transfer_question": "晚一点交代身份，具体改变了前面哪种理解？"
+    },
+    {
+      "id": "soulless",
+      "title": "Soulless",
+      "creator": "yoav_yariv",
+      "source_url": "https://higgsfield.ai/@yoav_yariv/projects/soulless",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 72,
+          "visible": "弹琴的双手"
+        },
+        {
+          "time_seconds": 330,
+          "visible": "机械犬陪伴受伤的人"
+        },
+        {
+          "time_seconds": 990,
+          "visible": "机械犬的过热警示"
+        }
+      ],
+      "interpretation": "技术带来的伤害和照料在同一人的生活中并存。",
+      "limits": "私人关系的说服力不能代替完整的劳动与治理讨论。",
+      "transfer_question": "抽象立场是否让位给具体关系中的冲突与代价？"
+    },
+    {
+      "id": "the-coat",
+      "title": "THE COAT",
+      "creator": "davidacfilm",
+      "source_url": "https://higgsfield.ai/@davidacfilm/projects/the-coat",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 54,
+          "visible": "童年穿着红外套"
+        },
+        {
+          "time_seconds": 540,
+          "visible": "母子相依"
+        }
+      ],
+      "interpretation": "同一物件能容纳照顾与束缚，不必先把关系简单二分。",
+      "limits": "寓言里的和解不意味着现实中的每个人都应和解。",
+      "transfer_question": "这个物件的哪两种可见性质对应关系里的矛盾？"
+    },
+    {
+      "id": "morek",
+      "title": "Morek",
+      "creator": "lovii",
+      "source_url": "https://higgsfield.ai/@lovii/projects/morek",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 60,
+          "visible": "男孩头上的花"
+        },
+        {
+          "time_seconds": 294,
+          "visible": "靠近面孔的剑"
+        },
+        {
+          "time_seconds": 474,
+          "visible": "成年形象与花"
+        }
+      ],
+      "interpretation": "保护亲人和获得认可的愿望可能被暴力利用。",
+      "limits": "部分对白关系待核，不给未确认的动作强行归责或指认真实战争。",
+      "transfer_question": "社会议题是否通过具体的愿望进入人物生活？"
+    },
+    {
+      "id": "lullaby",
+      "title": "Lullaby",
+      "creator": "keigo_matsumaru",
+      "source_url": "https://higgsfield.ai/@keigo_matsumaru/projects/lullaby",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 264,
+          "visible": "归还圣剑的仪式"
+        },
+        {
+          "time_seconds": 924,
+          "visible": "告别中的拥抱"
+        },
+        {
+          "time_seconds": 1092,
+          "visible": "晚年给孩子讲述"
+        }
+      ],
+      "interpretation": "任务完成与私人失去同步，告别以后的人生也值得交代。",
+      "limits": "长段对话节奏和音乐未完成听审；不据抽帧称赞或否定表演时长。",
+      "transfer_question": "集体目标完成之后，承受代价的人怎样继续生活？"
+    },
+    {
+      "id": "girls-demons",
+      "title": "GIRLS / DEMONS",
+      "creator": "tambv",
+      "source_url": "https://higgsfield.ai/@tambv/projects/girls-demons",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 84,
+          "visible": "亲密关系片段"
+        },
+        {
+          "time_seconds": 342,
+          "visible": "后视镜中的异样形象"
+        },
+        {
+          "time_seconds": 426,
+          "visible": "自我对视"
+        }
+      ],
+      "interpretation": "主观叙述既讲别人的样子，也暴露叙述者解释自己的需要。",
+      "limits": "指出叙述者不可靠，不代表女性角色已有充分主体性。",
+      "transfer_question": "影片要求相信谁，又给了我们什么理由怀疑他？"
+    },
+    {
+      "id": "the-elevator",
+      "title": "The Elevator",
+      "creator": "curious_media",
+      "source_url": "https://higgsfield.ai/@curious_media/projects/the-elevator",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 114,
+          "visible": "家具失序的室内"
+        },
+        {
+          "time_seconds": 318,
+          "visible": "白色空场中的小人物"
+        },
+        {
+          "time_seconds": 486,
+          "visible": "新生儿与家人"
+        }
+      ],
+      "interpretation": "固定空间连接变化，结尾让闯关获得抵达生命的读法。",
+      "limits": "这是解释而非作者定论；不把每一层硬配一个人生阶段。",
+      "transfer_question": "结尾的解释是否足够支持每一次场景变化？"
+    },
+    {
+      "id": "hunger",
+      "title": "HUNGER",
+      "creator": "sssacccade",
+      "source_url": "https://higgsfield.ai/@sssacccade/projects/hunger-ai-short-film",
+      "award": "Honorable Mention",
+      "prize_usd": 10000,
+      "evidence_status": "visual-sampling-no-complete-audio-review",
+      "observations": [
+        {
+          "time_seconds": 30,
+          "visible": "可爱的小型Yoki"
+        },
+        {
+          "time_seconds": 114,
+          "visible": "杂物堆积与长大的生物"
+        },
+        {
+          "time_seconds": 198,
+          "visible": "长成怪物的Yoki"
+        }
+      ],
+      "interpretation": "重复循环通过身体和居住空间的变化变得可见。",
+      "limits": "未充分展开广告和社会压力，不能只责怪个人。",
+      "transfer_question": "这个循环开始时给了人物什么好处，后来如何挤压生活？"
+    }
+  ]
+}
